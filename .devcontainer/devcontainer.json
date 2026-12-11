@@ -1,0 +1,4 @@
+{
+  "name": "cp-sat-typescript",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22"
+}
